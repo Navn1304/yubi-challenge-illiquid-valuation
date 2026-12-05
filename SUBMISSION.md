@@ -2,7 +2,7 @@
 **Candidate Name:** Naveenkrishna H
 **Institution & Roll Identifier:** VIT Chennai | 23BAI1159
 **GitHub Repository Link:** https://github.com/Navn1304/yubi-challenge-illiquid-valuation
-**Target Commit Hash:** See frozen commit SHA submitted in form (main HEAD)
+**Target Commit Hash:** 75a30b8bd4947dbb1686287f0cf0a2969adda249
 
 ## 1. Problem Definition
 Illiquid fixed-income instruments (corporate bonds, structured credit) trade infrequently, leaving stale last-traded prices that diverge from current macro and credit conditions. A production valuation engine must infer fair value without overfitting to stale prints while outputting mathematically calibrated confidence intervals that widen honestly as epistemic uncertainty (staleness, thin liquidity, unseen issuers) grows.
